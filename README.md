@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo-rounded.png" width="110" alt="MioBudget Logo" />
+</p>
+<img width="1280" height="640" alt="github-social-preview" src="https://github.com/user-attachments/assets/913f9982-257a-4bcd-b353-88abce656342" />
 # MioBudget — Offline Personal Finance & Savings Tracker
 
 **MioBudget** is a privacy-first, 100% offline personal finance Android application designed with a **Nothing OS** aesthetic (OLED pitch-black background, dot-matrix textures, monochrome SVG icons, and Nothing Red `#D71921` accents).
