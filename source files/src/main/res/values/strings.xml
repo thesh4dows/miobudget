@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MioBudget</string>
+    <string name="widget_desc">Mostra il budget disponibile e le statistiche del mese (2x2)</string>
+</resources>

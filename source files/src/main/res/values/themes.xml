@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.MioBudget" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">#000000</item>
+        <item name="colorPrimary">#D71921</item>
+    </style>
+</resources>
